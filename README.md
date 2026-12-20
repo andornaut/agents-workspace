@@ -7,9 +7,10 @@ installed as a Workspace Kit peer dependency.
 
 Across harnesses, group single-role projects under Dev Workspace and
 multi-role projects under their own checkout's project wherever the harness
-supports assigning conversations to projects. Every conversation runs commands
-in its registered checkout. In Codex and on mobile, the coordinator and all
-five current projects appear under Dev Workspace.
+supports assigning conversations to projects. Codex uses the Dev Workspace
+directory for the coordinator and all five current projects so they appear
+together on mobile. Run repository commands with the role's registered
+checkout as the working directory.
 
 ## Getting started
 
