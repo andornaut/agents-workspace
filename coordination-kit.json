@@ -19,6 +19,10 @@
     },
     "mrs": {
       "path": "../mrs"
+    },
+    "wyoming-stt-bridge": {
+      "short": "wy-stt",
+      "path": "../wyoming-stt-bridge"
     }
   }
 }

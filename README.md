@@ -1,9 +1,13 @@
 # Dev Workspace
 
-Dev Workspace coordinates the Ansible Control, Faramir, GitHub Config Drift, and
-MRS roles from their sibling checkouts. Session names use the `dev` suffix, for example
-`codex-dev`. Delivery is disabled. Delivery Kit is installed as a Workspace
-Kit peer dependency.
+Dev Workspace coordinates Ansible Control, Faramir, GitHub Config Drift, MRS,
+and Wyoming STT Bridge from their sibling checkouts. Session names use the
+`dev` suffix, for example `codex-dev`. Delivery is disabled. Delivery Kit is
+installed as a Workspace Kit peer dependency.
+
+Use the Dev Workspace project in the Codex client to group related
+conversations. Each role keeps its registered checkout when it starts,
+resumes, or hands off.
 
 ## Getting started
 
