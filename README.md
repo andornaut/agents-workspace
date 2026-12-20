@@ -19,6 +19,6 @@ Install the pinned Node version from `.nvmrc`, run `npm ci`, and use
 before using `npm start` to start or resume the workspace's sessions.
 Use `npm stop` to stop them.
 
-Follow [Workspace Kit getting started](https://github.com/andornaut/workspace-kit/blob/v2.3.0/docs/guides/getting-started.md)
-for setup and [Coordination Kit getting started](https://github.com/andornaut/coordination-kit/blob/v24.2.1/docs/guides/getting-started.md)
+Follow [Workspace Kit getting started](https://github.com/andornaut/workspace-kit/blob/v2.5.0/docs/guides/getting-started.md)
+for setup and [Coordination Kit getting started](https://github.com/andornaut/coordination-kit/blob/v24.3.0/docs/guides/getting-started.md)
 for role registration.
