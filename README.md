@@ -12,6 +12,9 @@ directory for the coordinator and all six current projects so they appear
 together on mobile. Run repository commands with the role's registered
 checkout as the working directory.
 
+From a shell in tmux, run `npm exec -- workspace-kit pick` at the workspace
+root to switch to a verified live conversation in any harness.
+
 ## Getting started
 
 Install the pinned Node version from `.nvmrc`, run `npm ci`, and use
@@ -19,6 +22,6 @@ Install the pinned Node version from `.nvmrc`, run `npm ci`, and use
 before using `npm start` to start or resume the workspace's sessions.
 Use `npm stop` to stop them.
 
-Follow [Workspace Kit getting started](https://github.com/andornaut/workspace-kit/blob/v2.5.0/docs/guides/getting-started.md)
+Follow [Workspace Kit getting started](https://github.com/andornaut/workspace-kit/blob/v2.6.0/docs/guides/getting-started.md)
 for setup and [Coordination Kit getting started](https://github.com/andornaut/coordination-kit/blob/v24.3.0/docs/guides/getting-started.md)
 for role registration.
