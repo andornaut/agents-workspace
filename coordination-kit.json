@@ -3,7 +3,8 @@
   "apps": {
     "ansible-ctrl": {
       "short": "ansictrl",
-      "path": "../ansible-ctrl"
+      "path": "../ansible-ctrl",
+      "workSync": true
     },
     "dev-workspace": {
       "short": "dev",
