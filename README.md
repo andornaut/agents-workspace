@@ -5,9 +5,11 @@ and Wyoming STT Bridge from their sibling checkouts. Session names use the
 `dev` suffix, for example `codex-dev`. Delivery is disabled. Delivery Kit is
 installed as a Workspace Kit peer dependency.
 
-Use the Dev Workspace project in the Codex client to group related
-conversations. Each role keeps its registered checkout when it starts,
-resumes, or hands off.
+Across harnesses, group single-role projects under Dev Workspace and
+multi-role projects under their own checkout's project wherever the harness
+supports assigning conversations to projects. Every conversation runs commands
+in its registered checkout. In Codex and on mobile, the coordinator and all
+five current projects appear under Dev Workspace.
 
 ## Getting started
 
