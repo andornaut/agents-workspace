@@ -2,8 +2,10 @@
 
 Dev Workspace coordinates AI Maintainer, Ansible Control, Faramir, GitHub
 Config Drift, MRS and Wyoming STT Bridge from their sibling checkouts. Session
-names use the `dev` suffix, for example `codex-dev`. Delivery is disabled.
-Delivery Kit is installed as a Workspace Kit peer dependency.
+names use the `dev` suffix, for example `codex-dev`. Workspace Kit manages
+the Delivery Kit runner. The six project checkouts use one-off-only delivery
+without a scheduled cron or a deployment route. Dev Workspace itself has no
+delivery configuration.
 
 Across harnesses, group single-role projects under Dev Workspace and
 multi-role projects under their own checkout's project wherever the harness
@@ -25,3 +27,11 @@ Use `npm stop` to stop them.
 Follow [Workspace Kit getting started](https://github.com/andornaut/workspace-kit/blob/v2.6.0/docs/guides/getting-started.md)
 for setup and [Coordination Kit getting started](https://github.com/andornaut/coordination-kit/blob/v24.3.0/docs/guides/getting-started.md)
 for role registration.
+
+## One-off delivery
+
+Run `npm exec -- delivery-kit status` to inspect the runner and project delivery
+state. With explicit operator authorization, use
+`npm exec -- delivery-kit delivery ship APP --key KEY` to gate the current local
+HEAD of a configured project, push it and watch its CI. Reuse the key to retrieve
+the same request receipt.
