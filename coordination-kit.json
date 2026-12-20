@@ -1,0 +1,23 @@
+{
+  "schema": 2,
+  "apps": {
+    "ansible-ctrl": {
+      "short": "ansictrl",
+      "path": "../ansible-ctrl"
+    },
+    "dev-workspace": {
+      "short": "dev",
+      "path": "."
+    },
+    "faramir": {
+      "path": "../faramir"
+    },
+    "github-config-drift": {
+      "short": "gh-drift",
+      "path": "../github-config-drift"
+    },
+    "mrs": {
+      "path": "../mrs"
+    }
+  }
+}

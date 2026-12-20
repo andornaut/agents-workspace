@@ -1,0 +1,5 @@
+{
+  "schema": 6,
+  "tmuxSessionSuffix": "dev",
+  "delivery": { "managed": false }
+}

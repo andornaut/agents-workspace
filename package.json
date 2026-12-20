@@ -1,0 +1,14 @@
+{
+  "name": "dev-workspace",
+  "private": true,
+  "scripts": {
+    "check": "workspace-kit check",
+    "start": "workspace-kit start --all",
+    "stop": "workspace-kit stop --all"
+  },
+  "devDependencies": {
+    "@andornaut/coordination-kit": "https://github.com/andornaut/coordination-kit/releases/download/v24.2.1/coordination-kit-24.2.1.tgz",
+    "@andornaut/delivery-kit": "https://github.com/andornaut/delivery-kit/releases/download/v24.0.0/delivery-kit-24.0.0.tgz",
+    "@andornaut/workspace-kit": "https://github.com/andornaut/workspace-kit/releases/download/v2.3.0/workspace-kit-2.3.0.tgz"
+  }
+}
