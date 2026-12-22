@@ -27,10 +27,6 @@
     "workspace-kit": {
       "short": "ws-kit",
       "path": "../workspace-kit"
-    },
-    "wyoming-stt-bridge": {
-      "short": "wy-stt",
-      "path": "../wyoming-stt-bridge"
     }
   }
 }
