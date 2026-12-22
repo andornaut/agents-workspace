@@ -1,11 +1,8 @@
 # Dev Workspace
 
-Dev Workspace coordinates AI Maintainer, Ansible Control, Coordination Kit,
-Delivery Kit, Faramir, GitHub Config Drift, MRS, Workspace Kit and Wyoming STT
-Bridge from their sibling checkouts. Session names use the `dev` suffix, for
-example `codex-dev`. Workspace Kit manages the Delivery Kit runner. The three kits
-and Dev Workspace have no delivery configuration. The other checkouts use
-one-off-only delivery without a scheduled cron or a deployment route.
+Dev Workspace coordinates Coordination Kit, Delivery Kit, Faramir and Workspace
+Kit from their sibling checkouts. Session names use the `dev` suffix, for example
+`codex-dev`.
 
 Across harnesses, group single-role projects under Dev Workspace and
 multi-role projects under their own checkout's project wherever the harness
@@ -26,14 +23,12 @@ before using `npm start` to start or resume the workspace's sessions.
 Use `npm stop` to stop them. Claude sessions launch with Remote Control; a live
 session gets it at its next restart.
 
-Follow [Workspace Kit getting started](https://github.com/andornaut/workspace-kit/blob/v2.9.0/docs/guides/getting-started.md)
+Follow [Workspace Kit getting started](https://github.com/andornaut/workspace-kit/blob/v2.9.1/docs/guides/getting-started.md)
 for setup and [Coordination Kit getting started](https://github.com/andornaut/coordination-kit/blob/v24.7.0/docs/guides/getting-started.md)
 for role registration.
 
-## One-off delivery
+## Releases
 
-Run `npm exec -- delivery-kit status` to inspect the runner and project delivery
-state. With explicit operator authorization, use
-`npm exec -- delivery-kit delivery ship APP --key KEY` to gate the current local
-HEAD of a configured project, push it and watch its CI. Reuse the key to retrieve
-the same request receipt.
+Push with Git, then run `npm exec -- coordination-kit work verify ID`, which waits
+for CI and closes the work item. No project here has a deployment route, so the
+workspace runs no Delivery Kit runner. Workspace Kit requires the installed package.

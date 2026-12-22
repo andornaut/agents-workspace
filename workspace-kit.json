@@ -3,6 +3,5 @@
   "tmuxSessionSuffix": "dev",
   "harnesses": {
     "claude": { "remoteControl": true }
-  },
-  "delivery": { "managed": true }
+  }
 }
