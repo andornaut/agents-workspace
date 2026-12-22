@@ -1,11 +1,6 @@
 {
   "schema": 2,
   "apps": {
-    "ansible-ctrl": {
-      "short": "ansictrl",
-      "path": "../ansible-ctrl",
-      "workSync": true
-    },
     "coordination-kit": {
       "short": "coord",
       "path": "../coordination-kit"
