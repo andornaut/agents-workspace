@@ -9,8 +9,8 @@
       "short": "delivery",
       "path": "../delivery-kit"
     },
-    "dev-workspace": {
-      "short": "dev",
+    "agents-workspace": {
+      "short": "agents",
       "path": "."
     },
     "faramir": {

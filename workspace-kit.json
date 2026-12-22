@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "tmuxSessionSuffix": "dev",
+  "tmuxSessionSuffix": "agents",
   "harnesses": {
     "claude": { "remoteControl": true }
   }

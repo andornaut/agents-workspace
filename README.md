@@ -1,13 +1,13 @@
-# Dev Workspace
+# Agents Workspace
 
-Dev Workspace coordinates Coordination Kit, Delivery Kit, Faramir and Workspace
-Kit from their sibling checkouts. Session names use the `dev` suffix, for example
-`codex-dev`.
+Agents Workspace coordinates Coordination Kit, Delivery Kit, Faramir and Workspace
+Kit from their sibling checkouts. Session names use the `agents` suffix, for example
+`codex-agents`.
 
-Across harnesses, group single-role projects under Dev Workspace and
+Across harnesses, group single-role projects under Agents Workspace and
 multi-role projects under their own checkout's project wherever the harness
 supports assigning conversations to projects. Codex and Claude sessions start in
-the Dev Workspace directory so that the coordinator and all current projects
+the Agents Workspace directory so that the coordinator and all current projects
 appear together on mobile. Each Claude session then moves to its own checkout.
 Run repository commands with the role's registered
 checkout as the working directory.

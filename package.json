@@ -1,5 +1,5 @@
 {
-  "name": "dev-workspace",
+  "name": "agents-workspace",
   "private": true,
   "scripts": {
     "check": "workspace-kit check",
