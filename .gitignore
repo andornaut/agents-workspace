@@ -1,3 +1,4 @@
+/.codex-attachments/
 /.*-kit/
-/.worktrees/
 /node_modules/
+/.worktrees/
