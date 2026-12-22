@@ -1,11 +1,11 @@
 # Dev Workspace
 
-Dev Workspace coordinates AI Maintainer, Ansible Control, Delivery Kit, Faramir,
-GitHub Config Drift, MRS, Workspace Kit and Wyoming STT Bridge from their sibling
-checkouts. Session names use the `dev` suffix, for example `codex-dev`. Workspace
-Kit manages the Delivery Kit runner. Delivery Kit, Workspace Kit and Dev Workspace
-have no delivery configuration. The other checkouts use one-off-only delivery
-without a scheduled cron or a deployment route.
+Dev Workspace coordinates AI Maintainer, Ansible Control, Coordination Kit,
+Delivery Kit, Faramir, GitHub Config Drift, MRS, Workspace Kit and Wyoming STT
+Bridge from their sibling checkouts. Session names use the `dev` suffix, for
+example `codex-dev`. Workspace Kit manages the Delivery Kit runner. The three kits
+and Dev Workspace have no delivery configuration. The other checkouts use
+one-off-only delivery without a scheduled cron or a deployment route.
 
 Across harnesses, group single-role projects under Dev Workspace and
 multi-role projects under their own checkout's project wherever the harness
