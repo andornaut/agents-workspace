@@ -9,9 +9,10 @@ one-off-only delivery without a scheduled cron or a deployment route.
 
 Across harnesses, group single-role projects under Dev Workspace and
 multi-role projects under their own checkout's project wherever the harness
-supports assigning conversations to projects. Codex uses the Dev Workspace
-directory for the coordinator and all current projects so they appear
-together on mobile. Run repository commands with the role's registered
+supports assigning conversations to projects. Codex and Claude sessions start in
+the Dev Workspace directory so that the coordinator and all current projects
+appear together on mobile. Each Claude session then moves to its own checkout.
+Run repository commands with the role's registered
 checkout as the working directory.
 
 From a shell in tmux, run `npm exec -- workspace-kit pick` at the workspace
@@ -25,8 +26,8 @@ before using `npm start` to start or resume the workspace's sessions.
 Use `npm stop` to stop them. Claude sessions launch with Remote Control; a live
 session gets it at its next restart.
 
-Follow [Workspace Kit getting started](https://github.com/andornaut/workspace-kit/blob/v2.6.0/docs/guides/getting-started.md)
-for setup and [Coordination Kit getting started](https://github.com/andornaut/coordination-kit/blob/v24.4.0/docs/guides/getting-started.md)
+Follow [Workspace Kit getting started](https://github.com/andornaut/workspace-kit/blob/v2.8.0/docs/guides/getting-started.md)
+for setup and [Coordination Kit getting started](https://github.com/andornaut/coordination-kit/blob/v24.6.0/docs/guides/getting-started.md)
 for role registration.
 
 ## One-off delivery
