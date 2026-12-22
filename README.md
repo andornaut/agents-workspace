@@ -24,7 +24,7 @@ starts or resumes a Claude session in each crew. `npm stop` stops every session
 and pauses workspace wakes. Claude sessions launch with Remote Control.
 
 Follow [Workspace Kit getting started](https://github.com/andornaut/workspace-kit/blob/v7.0.0/docs/guides/getting-started.md)
-for setup and [Coordination Kit getting started](https://github.com/andornaut/coordination-kit/blob/v28.0.0/docs/guides/getting-started.md)
+for setup and [Coordination Kit getting started](https://github.com/andornaut/coordination-kit/blob/v28.0.1/docs/guides/getting-started.md)
 for crew setup.
 
 ## Releases
