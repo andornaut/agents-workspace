@@ -3,14 +3,14 @@
   "private": true,
   "scripts": {
     "check": "workspace-kit check",
-    "start": "workspace-kit start --all",
+    "start": "workspace-kit start --harness claude",
     "stop": "workspace-kit stop --all",
     "prepare": "husky"
   },
   "devDependencies": {
-    "@andornaut/coordination-kit": "https://github.com/andornaut/coordination-kit/releases/download/v24.7.0/coordination-kit-24.7.0.tgz",
-    "@andornaut/delivery-kit": "https://github.com/andornaut/delivery-kit/releases/download/v24.1.0/delivery-kit-24.1.0.tgz",
-    "@andornaut/workspace-kit": "https://github.com/andornaut/workspace-kit/releases/download/v2.9.1/workspace-kit-2.9.1.tgz",
+    "@andornaut/coordination-kit": "https://github.com/andornaut/coordination-kit/releases/download/v25.1.0/coordination-kit-25.1.0.tgz",
+    "@andornaut/delivery-kit": "https://github.com/andornaut/delivery-kit/releases/download/v25.0.0/delivery-kit-25.0.0.tgz",
+    "@andornaut/workspace-kit": "https://github.com/andornaut/workspace-kit/releases/download/v3.0.0/workspace-kit-3.0.0.tgz",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
     "prettier": "^3.10.2"
