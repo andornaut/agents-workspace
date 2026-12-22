@@ -23,7 +23,7 @@ existing session in its own harness and creates none; `npm start -- --harness cl
 starts or resumes a Claude session in each crew. `npm stop` stops every session
 and pauses workspace wakes. Claude sessions launch with Remote Control.
 
-Follow [Workspace Kit getting started](https://github.com/andornaut/workspace-kit/blob/v6.0.0/docs/guides/getting-started.md)
+Follow [Workspace Kit getting started](https://github.com/andornaut/workspace-kit/blob/v6.1.0/docs/guides/getting-started.md)
 for setup and [Coordination Kit getting started](https://github.com/andornaut/coordination-kit/blob/v27.0.0/docs/guides/getting-started.md)
 for crew setup.
 
