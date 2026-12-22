@@ -12,7 +12,8 @@ jobs:
   lint:
     name: Lint
     runs-on: ubuntu-latest
-    # Capped well under the six-hour default, so a hung job fails.
+    # Capped well under the six-hour default: nothing here runs longer than
+    # a few minutes, so a job still going at ten has hung rather than failed.
     timeout-minutes: 10
     steps:
       - name: Checkout code
