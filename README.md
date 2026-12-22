@@ -22,7 +22,8 @@ root to switch to a verified live conversation in any harness.
 Install the pinned Node version from `.nvmrc`, run `npm ci`, and use
 `npm run check` to verify the workspace configuration. Register role bindings
 before using `npm start` to start or resume the workspace's sessions.
-Use `npm stop` to stop them.
+Use `npm stop` to stop them. Claude sessions launch with Remote Control; a live
+session gets it at its next restart.
 
 Follow [Workspace Kit getting started](https://github.com/andornaut/workspace-kit/blob/v2.6.0/docs/guides/getting-started.md)
 for setup and [Coordination Kit getting started](https://github.com/andornaut/coordination-kit/blob/v24.4.0/docs/guides/getting-started.md)

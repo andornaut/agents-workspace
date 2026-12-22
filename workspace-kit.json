@@ -1,5 +1,8 @@
 {
   "schema": 6,
   "tmuxSessionSuffix": "dev",
+  "harnesses": {
+    "claude": { "remoteControl": true }
+  },
   "delivery": { "managed": true }
 }
