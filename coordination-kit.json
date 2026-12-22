@@ -1,10 +1,6 @@
 {
   "schema": 2,
   "apps": {
-    "ai-maintainer": {
-      "short": "ai-maint",
-      "path": "../ai-maintainer"
-    },
     "ansible-ctrl": {
       "short": "ansictrl",
       "path": "../ansible-ctrl",
