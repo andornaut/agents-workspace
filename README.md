@@ -22,8 +22,8 @@ Install the pinned Node version from `.nvmrc`, run `npm ci`, and use
 resumes a Claude session in each crew, and `npm stop` stops every session, in any
 harness, and pauses workspace wakes. Claude sessions launch with Remote Control.
 
-Follow [Workspace Kit getting started](https://github.com/andornaut/workspace-kit/blob/v3.1.0/docs/guides/getting-started.md)
-for setup and [Coordination Kit getting started](https://github.com/andornaut/coordination-kit/blob/v25.1.0/docs/guides/getting-started.md)
+Follow [Workspace Kit getting started](https://github.com/andornaut/workspace-kit/blob/v4.0.0/docs/guides/getting-started.md)
+for setup and [Coordination Kit getting started](https://github.com/andornaut/coordination-kit/blob/v26.0.0/docs/guides/getting-started.md)
 for crew setup.
 
 ## Releases
