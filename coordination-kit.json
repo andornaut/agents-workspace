@@ -21,10 +21,6 @@
     "faramir": {
       "path": "../faramir"
     },
-    "github-config-drift": {
-      "short": "gh-drift",
-      "path": "../github-config-drift"
-    },
     "mrs": {
       "path": "../mrs"
     },
