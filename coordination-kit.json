@@ -21,9 +21,6 @@
     "faramir": {
       "path": "../faramir"
     },
-    "mrs": {
-      "path": "../mrs"
-    },
     "workspace-kit": {
       "short": "ws-kit",
       "path": "../workspace-kit"
