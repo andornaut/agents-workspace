@@ -7,8 +7,8 @@
     "stop": "workspace-kit stop --all"
   },
   "devDependencies": {
-    "@andornaut/coordination-kit": "https://github.com/andornaut/coordination-kit/releases/download/v24.6.0/coordination-kit-24.6.0.tgz",
+    "@andornaut/coordination-kit": "https://github.com/andornaut/coordination-kit/releases/download/v24.7.0/coordination-kit-24.7.0.tgz",
     "@andornaut/delivery-kit": "https://github.com/andornaut/delivery-kit/releases/download/v24.1.0/delivery-kit-24.1.0.tgz",
-    "@andornaut/workspace-kit": "https://github.com/andornaut/workspace-kit/releases/download/v2.8.1/workspace-kit-2.8.1.tgz"
+    "@andornaut/workspace-kit": "https://github.com/andornaut/workspace-kit/releases/download/v2.9.0/workspace-kit-2.9.0.tgz"
   }
 }

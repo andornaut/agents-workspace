@@ -26,8 +26,8 @@ before using `npm start` to start or resume the workspace's sessions.
 Use `npm stop` to stop them. Claude sessions launch with Remote Control; a live
 session gets it at its next restart.
 
-Follow [Workspace Kit getting started](https://github.com/andornaut/workspace-kit/blob/v2.8.1/docs/guides/getting-started.md)
-for setup and [Coordination Kit getting started](https://github.com/andornaut/coordination-kit/blob/v24.6.0/docs/guides/getting-started.md)
+Follow [Workspace Kit getting started](https://github.com/andornaut/workspace-kit/blob/v2.9.0/docs/guides/getting-started.md)
+for setup and [Coordination Kit getting started](https://github.com/andornaut/coordination-kit/blob/v24.7.0/docs/guides/getting-started.md)
 for role registration.
 
 ## One-off delivery
