@@ -19,8 +19,8 @@ root to switch to a verified live conversation in any harness.
 
 Install the pinned Node version from `.nvmrc`, run `npm ci`, and use
 `npm run check` to verify the workspace configuration. `npm start` starts or
-resumes a Claude session in each crew, and `npm stop` stops the sessions. Claude sessions launch with Remote Control; a live
-session gets it at its next restart.
+resumes a Claude session in each crew, and `npm stop` stops every session, in any
+harness, and pauses workspace wakes. Claude sessions launch with Remote Control.
 
 Follow [Workspace Kit getting started](https://github.com/andornaut/workspace-kit/blob/v3.0.0/docs/guides/getting-started.md)
 for setup and [Coordination Kit getting started](https://github.com/andornaut/coordination-kit/blob/v25.1.0/docs/guides/getting-started.md)
@@ -28,7 +28,7 @@ for crew setup.
 
 ## Releases
 
-Set the work file's status to `done`, push with Git, then run
+Set the work file's status to `done`, commit, push to `main` with Git, then run
 `npm exec -- coordination-kit work close ID`, which waits for CI and closes the
 work item. No project here has a deployment route, so the workspace runs no
 Delivery Kit runner. The Delivery Kit package stays installed because Workspace Kit
