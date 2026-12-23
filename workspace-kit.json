@@ -2,6 +2,15 @@
   "schema": 6,
   "tmuxSessionSuffix": "agents",
   "harnesses": {
-    "claude": { "remoteControl": true }
+    "claude": {
+      "mode": "bypass",
+      "remoteControl": true
+    },
+    "codex": {
+      "mode": "bypass"
+    },
+    "mistral": {
+      "mode": "bypass"
+    }
   }
 }
