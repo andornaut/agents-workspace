@@ -1,6 +1,9 @@
 # Agents Workspace
 
-The Coordination Kit and Workspace Kit workspace of the agent tools.
+Agents Workspace coordinates the agent tools below. It runs on
+[Workspace Kit](https://github.com/andornaut/workspace-kit),
+[Delivery Kit](https://github.com/andornaut/delivery-kit) and
+[Coordination Kit](https://github.com/andornaut/coordination-kit).
 
 ## Projects
 
@@ -13,14 +16,22 @@ The Coordination Kit and Workspace Kit workspace of the agent tools.
 
 ## Get started
 
-Clone the projects beside this repository, install the Node version in `.nvmrc`,
-then run `npm ci` and `npm start -- --harness claude`. Later,
-`npm start` resumes the existing sessions, `npm stop` stops them and
-`npm run check` verifies the configuration. Tmux session names end in `-agents`.
+Clone the projects next to this checkout at the paths in
+[`coordination-kit.json`](coordination-kit.json) and use the Node version in
+`.nvmrc`.
 
-See Workspace Kit's
+```sh
+npm ci --ignore-scripts && npm run prepare   # install, then set up the git hook
+npm start -- --harness claude                # create each crew's session
+npm start                                    # later: resume them
+npm stop
+npm run check                                # verify the configuration
+```
+
+Workspace Kit's
 [getting started](https://github.com/andornaut/workspace-kit/blob/main/docs/guides/getting-started.md)
-and [operations](https://github.com/andornaut/workspace-kit/blob/main/docs/guides/operations.md).
+and [operations](https://github.com/andornaut/workspace-kit/blob/main/docs/guides/operations.md)
+cover sessions.
 
 ## Delivery
 
