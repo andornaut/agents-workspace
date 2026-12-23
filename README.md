@@ -31,6 +31,7 @@ npm start -- --harness claude                # create each crew's session
 npm start                                    # later: resume them
 npm stop
 npm run check                                # verify the configuration
+make check                                   # lint Markdown, formatting and shell scripts in containers
 ```
 
 Workspace Kit's

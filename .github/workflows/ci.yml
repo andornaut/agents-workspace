@@ -21,25 +21,10 @@ jobs:
         with:
           persist-credentials: false
 
-      # The action bundles markdownlint-cli2, so its own tag is the tool pin and
-      # Dependabot proposes the bump through the github-actions ecosystem. It
-      # fetches nothing at run time, so a slow host cannot turn this red.
-      - name: Run markdownlint
-        uses: DavidAnson/markdownlint-cli2-action@v25.1.0
+      - name: Set up Docker
+        uses: docker/setup-docker-action@v5.8.0
         with:
-          # Empty on purpose. The action defaults this to `*.{md,markdown}`,
-          # which is the repository root only, and anything passed here outranks
-          # the `globs` in .markdownlint-cli2.yaml. Empty leaves the config file
-          # deciding, so this gate and a local `markdownlint-cli2` read one list.
-          globs: ""
+          version: v29.10.2
 
-      - name: Set up Node
-        uses: actions/setup-node@v7.2.0
-        with:
-          node-version-file: .nvmrc
-
-      - name: Install dependencies
-        run: npm ci --ignore-scripts
-
-      - name: Check formatting with Prettier
-        run: npm run lint
+      - name: Run checks
+        run: make check
