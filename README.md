@@ -1,9 +1,14 @@
 # Agents Workspace
 
-Agents Workspace coordinates the agent tools below. It runs on
-[Workspace Kit](https://github.com/andornaut/workspace-kit),
-[Delivery Kit](https://github.com/andornaut/delivery-kit) and
+Agents Workspace coordinates the agent tools below and runs on
+[Workspace Kit](https://github.com/andornaut/workspace-kit) and
 [Coordination Kit](https://github.com/andornaut/coordination-kit).
+
+| You want                                                         | Install                                |
+| ---------------------------------------------------------------- | -------------------------------------- |
+| One project whose agents track work, messages and decisions      | Coordination Kit                       |
+| Several projects run together, with their agent sessions in tmux | **Coordination Kit and Workspace Kit** |
+| Scheduled, checked delivery as well                              | add Delivery Kit to either             |
 
 ## Projects
 
@@ -32,10 +37,3 @@ Workspace Kit's
 [getting started](https://github.com/andornaut/workspace-kit/blob/main/docs/guides/getting-started.md)
 and [operations](https://github.com/andornaut/workspace-kit/blob/main/docs/guides/operations.md)
 cover sessions.
-
-## Delivery
-
-No project here has a deployment route, so the workspace runs no Delivery Kit
-runner; the package is installed because Workspace Kit requires it. Push to
-`main` with Git, then
-[close the work item](https://github.com/andornaut/coordination-kit/blob/main/docs/guides/standalone.md).
