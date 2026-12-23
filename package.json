@@ -5,6 +5,8 @@
     "check": "workspace-kit check",
     "start": "workspace-kit start",
     "stop": "workspace-kit stop --all",
+    "format": "prettier --write .",
+    "lint": "prettier --check .",
     "prepare": "husky"
   },
   "devDependencies": {

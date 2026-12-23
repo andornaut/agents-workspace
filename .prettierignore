@@ -1,0 +1,14 @@
+node_modules/
+.*-kit/
+.worktrees/
+.coordination-kit/
+.workspace-kit/
+package-lock.json
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+dist/
+build/
+coverage/
+vendor/
+generated/
