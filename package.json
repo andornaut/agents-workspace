@@ -10,7 +10,7 @@
     "prepare": "husky"
   },
   "devDependencies": {
-    "@andornaut/coordination-kit": "https://github.com/andornaut/coordination-kit/releases/download/v30.0.0/coordination-kit-30.0.0.tgz",
+    "@andornaut/coordination-kit": "https://github.com/andornaut/coordination-kit/releases/download/v30.1.0/coordination-kit-30.1.0.tgz",
     "@andornaut/workspace-kit": "https://github.com/andornaut/workspace-kit/releases/download/v10.2.1/workspace-kit-10.2.1.tgz",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
