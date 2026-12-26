@@ -1,6 +1,6 @@
 {
-  "schema": 3,
-  "apps": {
+  "schema": 4,
+  "projects": {
     "coordination-kit": {
       "short": "coord",
       "path": "../coordination-kit"
@@ -19,6 +19,15 @@
     "workspace-kit": {
       "short": "ws-kit",
       "path": "../workspace-kit"
+    }
+  },
+  "launch": {
+    "mode": "bypass",
+    "tmuxSessionSuffix": "agents",
+    "harnesses": {
+      "claude": {
+        "remoteControl": true
+      }
     }
   }
 }
